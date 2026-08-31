@@ -1,0 +1,91 @@
+
+:root {
+    --cyan-accent: #00e5ff;
+    --dark-bg: #121212;
+    --darker-bg: #0d0d0d;
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.bg-darker {
+    background-color: var(--darker-bg);
+}
+
+.text-cyan {
+    color: var(--cyan-accent) !important;
+}
+
+/* Custom Cyan Button */
+.btn-cyan {
+    background-color: var(--cyan-accent);
+    color: #000;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-cyan:hover {
+    background-color: #00b8cc;
+    color: #fff;
+}
+
+/* Social Icons */
+.social-icon {
+    color: var(--cyan-accent);
+    transition: color 0.3s ease;
+}
+
+.social-icon:hover {
+    color: #ffffff;
+}
+
+/* Skills Badges Styling */
+.skill-badge {
+    background-color: #2b3035;
+    color: #b0b0b0;
+    font-size: 0.9rem;
+    padding: 8px 14px;
+    font-weight: 500;
+    border: 1px solid #444;
+}
+
+/* Project Cards Hover */
+.project-card {
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Custom Form Input Focus */
+.form-control:focus {
+    background-color: #1a1a1a;
+    border-color: var(--cyan-accent);
+    box-shadow: 0 0 5px rgba(0, 229, 255, 0.5);
+    color: #fff;
+}
+/* Placeholder and Input Styling */
+.custom-input::placeholder {
+    color: #888888;
+    font-size: 0.95rem;
+}
+
+.custom-input {
+    background-color: #1a1a1a !important;
+}
+
+/* Custom Send Button to Match Image */
+.custom-send-btn {
+    background-color: #6c757d;
+    border: none;
+    color: #00e5ff !important;
+}
+
+.custom-send-btn:hover {
+    background-color: #5a6268;
+    color: #ffffff !important;
+}
